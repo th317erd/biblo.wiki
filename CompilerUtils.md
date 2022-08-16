@@ -1,6 +1,6 @@
 # CompilerUtils
 
-`const { CompilerUtils } = require('biblo').Compilers;`
+### `const { CompilerUtils } = require('biblo').Compilers;`
 
 `CompilerUtils` is a collection of misc
 utility functions used by the AST
@@ -23,7 +23,7 @@ the source code.
 > with each, and put the associated comments
 > into each &quot;artifact.comment&quot; key inside the
 > artifact.
-> 
+>
 > This method will also sort the artifacts by
 > source code position, and will also remove
 > any duplicate artifacts.
@@ -60,7 +60,7 @@ the source code.
 
 #### <a name="function-isGlobalComment"></a>function `isGlobalComment`(`artifacts`: `Artifact`): `boolean`
 > Check if the specified artifact is a global comment.
-> 
+>
 > Global comments take the form:
 > ```
 > ///! This is a global comment.
@@ -96,7 +96,7 @@ the source code.
 > This right here is a document comment.
 > They are the comments in the code that
 > begin with triple forward slash.
-> 
+>
 > Example return &quot;ParsedComment&quot; object:
 > ```javascript
 > {
@@ -181,7 +181,7 @@ the source code.
 
 #### <a name="function-removeDuplicateArtifacts"></a>function `removeDuplicateArtifacts`(`artifacts`: `Array<Artifact>`): `Array<Artifact>`
 > Remove duplicate artifacts from the list of artifacts.
-> 
+>
 > An artifact is considered a duplicate if its &quot;type&quot;,
 > &quot;start&quot; position, and &quot;end&quot; position properties are
 > the same.
