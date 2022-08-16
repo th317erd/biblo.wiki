@@ -14,7 +14,7 @@ code, such as a "ClassDeclaration", a
 generated from the comments found in
 the source code.
 
-#### <a name="function-collectCommentsIntoArtifacts"></a>function `collectCommentsIntoArtifacts`(`artifacts`: `Array&lt;Artifact&gt;`): Array&lt;Artifact&gt;
+#### <a name="function-collectCommentsIntoArtifacts"></a>function `collectCommentsIntoArtifacts`(`artifacts`: `Array&lt;Artifact&gt;`): `Array&lt;Artifact&gt;`
 > Collect all comments and assign them to
 > their respective artifact. This will iterate
 > all artifacts, find comments associated
@@ -31,7 +31,7 @@ the source code.
 >      > A list of artifacts and comment artifacts
 >      > to mutate.
 >
-> **Return value**: Array&lt;Artifact&gt;
+> **Return value**: `Array&lt;Artifact&gt;`
 >  > Return a new array of artifacts, where the
 >  > comment artifacts have been removed, and
 >  > inserted into their respective &quot;artifact.comment&quot;.
@@ -40,7 +40,7 @@ the source code.
 
 <br>
 
-#### <a name="function-getGlobalComment"></a>function `getGlobalComment`(`artifacts`: `Array&lt;Artifact&gt;`): Artifact | undefined
+#### <a name="function-getGlobalComment"></a>function `getGlobalComment`(`artifacts`: `Array&lt;Artifact&gt;`): `Artifact | undefined`
 > Search all provided artifacts and find the first global
 > comment. If no global comment is found, then return `undefined`.
 >
@@ -48,7 +48,7 @@ the source code.
 >   * `artifacts`: `Array&lt;Artifact&gt;`
 >      > A list of artifacts to search.
 >
-> **Return value**: Artifact | undefined
+> **Return value**: `Artifact | undefined`
 >  > Return the global comment artifact specified in
 >  > the source file if one exists, `undefined` otherwise.
 >
@@ -58,7 +58,7 @@ the source code.
 
 <br>
 
-#### <a name="function-isGlobalComment"></a>function `isGlobalComment`(`artifacts`: `Artifact`): boolean
+#### <a name="function-isGlobalComment"></a>function `isGlobalComment`(`artifacts`: `Artifact`): `boolean`
 > Check if the specified artifact is a global comment.
 > 
 > Global comments take the form:
@@ -82,7 +82,7 @@ the source code.
 >   * `artifacts`: `Artifact`
 >      > An artifact to check.
 >
-> **Return value**: boolean
+> **Return value**: `boolean`
 >  > Return `true` if the specified artifact is
 >  > a global comment, or `false` otherwise.
 >
@@ -92,7 +92,7 @@ the source code.
 
 <br>
 
-#### <a name="function-parseDocComment"></a>function `parseDocComment`(`comment`: `string`, `artifact`: `Artifact`): Array&lt;Artifact&gt;
+#### <a name="function-parseDocComment"></a>function `parseDocComment`(`comment`: `string`, `artifact`: `Artifact`): `Array&lt;Artifact&gt;`
 > Parse a document comment into its parts.
 > This right here is a document comment.
 > They are the comments in the code that
@@ -146,7 +146,7 @@ the source code.
 >   * `artifact`: `Artifact`
 >      > The artifact that is related to this comment.
 >
-> **Return value**: Array&lt;Artifact&gt;
+> **Return value**: `Array&lt;Artifact&gt;`
 >  > A parsed document comment object.
 >
 > **See also**: [parseDocComments](./CompilerUtils#function-parseDocComments)
@@ -155,7 +155,7 @@ the source code.
 
 <br>
 
-#### <a name="function-parseDocComments"></a>function `parseDocComments`(`artifacts`: `Array&lt;Artifact&gt;`): Array&lt;Artifact&gt;
+#### <a name="function-parseDocComments"></a>function `parseDocComments`(`artifacts`: `Array&lt;Artifact&gt;`): `Array&lt;Artifact&gt;`
 > Iterate all artifacts, finding the comment
 > artifacts. When a comment artifact is found
 > parse it using [parseDocComment](./CompilerUtils#function-parseDocComment).
@@ -170,7 +170,7 @@ the source code.
 >   * `artifacts`: `Array&lt;Artifact&gt;`
 >      > All artifacts to process.
 >
-> **Return value**: Array&lt;Artifact&gt;
+> **Return value**: `Array&lt;Artifact&gt;`
 >  > All artifacts, with their related comments parsed and stored inside them via the &quot;comment&quot; key.
 >
 > **Notes**:
@@ -182,7 +182,7 @@ the source code.
 
 <br>
 
-#### <a name="function-removeDuplicateArtifacts"></a>function `removeDuplicateArtifacts`(`artifacts`: `Array&lt;Artifact&gt;`): Array&lt;Artifact&gt;
+#### <a name="function-removeDuplicateArtifacts"></a>function `removeDuplicateArtifacts`(`artifacts`: `Array&lt;Artifact&gt;`): `Array&lt;Artifact&gt;`
 > Remove duplicate artifacts from the list of artifacts.
 > 
 > An artifact is considered a duplicate if its &quot;type&quot;,
@@ -194,7 +194,7 @@ the source code.
 >      > A list of artifacts and comment artifacts
 >      > to process.
 >
-> **Return value**: Array&lt;Artifact&gt;
+> **Return value**: `Array&lt;Artifact&gt;`
 >  > Return a new array of artifacts, where
 >  > duplicate artifacts have been removed.
 > 
@@ -202,7 +202,7 @@ the source code.
 
 <br>
 
-#### <a name="function-sortArtifacts"></a>function `sortArtifacts`(`artifacts`: `Array&lt;Artifact&gt;`, `startPositionKey`?: `string`): Array&lt;Artifact&gt;
+#### <a name="function-sortArtifacts"></a>function `sortArtifacts`(`artifacts`: `Array&lt;Artifact&gt;`, `startPositionKey`?: `string`): `Array&lt;Artifact&gt;`
 > Sort all artifacts by source code position.
 >
 > **Arguments**:
@@ -213,7 +213,7 @@ the source code.
 >      > An optional key to pull from each artifact to specify
 >      > its start position in the code.
 >
-> **Return value**: Array&lt;Artifact&gt;
+> **Return value**: `Array&lt;Artifact&gt;`
 >  > Return a new array of artifacts, where
 >  > the artifacts have been sorted based on
 >  > their position in the source code.
