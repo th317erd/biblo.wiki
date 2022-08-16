@@ -52,7 +52,7 @@ the source code.
 >  > Return the global comment artifact specified in
 >  > the source file if one exists, `undefined` otherwise.
 >
-> See also: [isGlobalComment](https:/github.com/th317erd/biblo/wiki/CompilerUtils#function-isGlobalComment)
+> See also: [isGlobalComment](./CompilerUtils#function-isGlobalComment)
 > 
 > <br> 
 
@@ -86,7 +86,7 @@ the source code.
 >  > Return `true` if the specified artifact is
 >  > a global comment, or `false` otherwise.
 >
-> See also: [getGlobalComment](https:/github.com/th317erd/biblo/wiki/CompilerUtils#function-getGlobalComment)
+> See also: [getGlobalComment](./CompilerUtils#function-getGlobalComment)
 > 
 > <br> 
 
@@ -149,7 +149,7 @@ the source code.
 > Return value: Array&lt;Artifact&gt;
 >  > A parsed document comment object.
 >
-> See also: [parseDocComments](https:/github.com/th317erd/biblo/wiki/CompilerUtils#function-parseDocComments)
+> See also: [parseDocComments](./CompilerUtils#function-parseDocComments)
 > 
 > <br> 
 
@@ -158,7 +158,7 @@ the source code.
 #### <a name="function-parseDocComments"></a>function `parseDocComments`(`artifacts`: Array&lt;Artifact&gt;): Array&lt;Artifact&gt;
 > Iterate all artifacts, finding the comment
 > artifacts. When a comment artifact is found
-> parse it using [parseDocComment](https:/github.com/th317erd/biblo/wiki/CompilerUtils#function-parseDocComment).
+> parse it using [parseDocComment](./CompilerUtils#function-parseDocComment).
 > Parsed comments are injected into the related
 > artifact under the &quot;comment&quot; key. After all
 > comment artifacts have been parsed and stored
@@ -176,7 +176,7 @@ the source code.
 > Notes:
 >   * This will mutate the incoming &quot;artifacts&quot; by adding a &quot;comment&quot; key to some.
 >
-> See also: [parseDocComment](https:/github.com/th317erd/biblo/wiki/CompilerUtils#function-parseDocComment)
+> See also: [parseDocComment](./CompilerUtils#function-parseDocComment)
 > 
 > <br> 
 
