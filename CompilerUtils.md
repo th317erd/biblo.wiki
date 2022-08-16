@@ -35,10 +35,7 @@ the source code.
 >  > Return a new array of artifacts, where the
 >  > comment artifacts have been removed, and
 >  > inserted into their respective &quot;artifact.comment&quot;.
-> 
-> <br>
-
-#### <a name="function-getGlobalComment"></a>function `getGlobalComment`(`artifacts`: `Array<Artifact>`): `Artifact | undefined`
+> #### <a name="function-getGlobalComment"></a>function `getGlobalComment`(`artifacts`: `Array<Artifact>`): `Artifact | undefined`
 > Search all provided artifacts and find the first global
 > comment. If no global comment is found, then return `undefined`.
 >
@@ -51,10 +48,7 @@ the source code.
 >  > the source file if one exists, `undefined` otherwise.
 >
 > **See also**: [isGlobalComment](./CompilerUtils#function-isGlobalComment)
-> 
-> <br>
-
-#### <a name="function-isGlobalComment"></a>function `isGlobalComment`(`artifacts`: `Artifact`): `boolean`
+> #### <a name="function-isGlobalComment"></a>function `isGlobalComment`(`artifacts`: `Artifact`): `boolean`
 > Check if the specified artifact is a global comment.
 > 
 > Global comments take the form:
@@ -83,10 +77,7 @@ the source code.
 >  > a global comment, or `false` otherwise.
 >
 > **See also**: [getGlobalComment](./CompilerUtils#function-getGlobalComment)
-> 
-> <br>
-
-#### <a name="function-parseDocComment"></a>function `parseDocComment`(`comment`: `string`, `artifact`: `Artifact`): `Array<Artifact>`
+> #### <a name="function-parseDocComment"></a>function `parseDocComment`(`comment`: `string`, `artifact`: `Artifact`): `Array<Artifact>`
 > Parse a document comment into its parts.
 > This right here is a document comment.
 > They are the comments in the code that
@@ -144,10 +135,7 @@ the source code.
 >  > A parsed document comment object.
 >
 > **See also**: [parseDocComments](./CompilerUtils#function-parseDocComments)
-> 
-> <br>
-
-#### <a name="function-parseDocComments"></a>function `parseDocComments`(`artifacts`: `Array<Artifact>`): `Array<Artifact>`
+> #### <a name="function-parseDocComments"></a>function `parseDocComments`(`artifacts`: `Array<Artifact>`): `Array<Artifact>`
 > Iterate all artifacts, finding the comment
 > artifacts. When a comment artifact is found
 > parse it using [parseDocComment](./CompilerUtils#function-parseDocComment).
@@ -169,10 +157,7 @@ the source code.
 >   * This will mutate the incoming &quot;artifacts&quot; by adding a &quot;comment&quot; key to some.
 >
 > **See also**: [parseDocComment](./CompilerUtils#function-parseDocComment)
-> 
-> <br>
-
-#### <a name="function-removeDuplicateArtifacts"></a>function `removeDuplicateArtifacts`(`artifacts`: `Array<Artifact>`): `Array<Artifact>`
+> #### <a name="function-removeDuplicateArtifacts"></a>function `removeDuplicateArtifacts`(`artifacts`: `Array<Artifact>`): `Array<Artifact>`
 > Remove duplicate artifacts from the list of artifacts.
 > 
 > An artifact is considered a duplicate if its &quot;type&quot;,
@@ -187,10 +172,7 @@ the source code.
 > **Return value**: `Array<Artifact>`
 >  > Return a new array of artifacts, where
 >  > duplicate artifacts have been removed.
-> 
-> <br>
-
-#### <a name="function-sortArtifacts"></a>function `sortArtifacts`(`artifacts`: `Array<Artifact>`, `startPositionKey`?: `string`): `Array<Artifact>`
+> #### <a name="function-sortArtifacts"></a>function `sortArtifacts`(`artifacts`: `Array<Artifact>`, `startPositionKey`?: `string`): `Array<Artifact>`
 > Sort all artifacts by source code position.
 >
 > **Arguments**:
@@ -206,7 +188,4 @@ the source code.
 >  > the artifacts have been sorted based on
 >  > their position in the source code.
 > 
-> <br>
-
-
 
