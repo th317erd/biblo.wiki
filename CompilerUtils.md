@@ -26,12 +26,12 @@ the source code.
 > source code position, and will also remove
 > any duplicate artifacts.
 >
-> Arguments:
+> **Arguments**:
 >   * `artifacts`: Array&lt;Artifact&gt;
 >      > A list of artifacts and comment artifacts
 >      > to mutate.
 >
-> Return value: Array&lt;Artifact&gt;
+> **Return value**: Array&lt;Artifact&gt;
 >  > Return a new array of artifacts, where the
 >  > comment artifacts have been removed, and
 >  > inserted into their respective &quot;artifact.comment&quot;.
@@ -44,15 +44,15 @@ the source code.
 > Search all provided artifacts and find the first global
 > comment. If no global comment is found, then return `undefined`.
 >
-> Arguments:
+> **Arguments**:
 >   * `artifacts`: Array&lt;Artifact&gt;
 >      > A list of artifacts to search.
 >
-> Return value: Artifact | undefined
+> **Return value**: Artifact | undefined
 >  > Return the global comment artifact specified in
 >  > the source file if one exists, `undefined` otherwise.
 >
-> See also: [isGlobalComment](./CompilerUtils#function-isGlobalComment)
+> **See also**: [isGlobalComment](./CompilerUtils#function-isGlobalComment)
 > 
 > <br> 
 
@@ -78,15 +78,15 @@ the source code.
 > ///! DocScope: MyCustomPageName
 > ```
 >
-> Arguments:
+> **Arguments**:
 >   * `artifacts`: Artifact
 >      > An artifact to check.
 >
-> Return value: boolean
+> **Return value**: boolean
 >  > Return `true` if the specified artifact is
 >  > a global comment, or `false` otherwise.
 >
-> See also: [getGlobalComment](./CompilerUtils#function-getGlobalComment)
+> **See also**: [getGlobalComment](./CompilerUtils#function-getGlobalComment)
 > 
 > <br> 
 
@@ -140,16 +140,16 @@ the source code.
 > }
 > ```
 >
-> Arguments:
+> **Arguments**:
 >   * `comment`: string
 >      > The document comment to parse.
 >   * `artifact`: Artifact
 >      > The artifact that is related to this comment.
 >
-> Return value: Array&lt;Artifact&gt;
+> **Return value**: Array&lt;Artifact&gt;
 >  > A parsed document comment object.
 >
-> See also: [parseDocComments](./CompilerUtils#function-parseDocComments)
+> **See also**: [parseDocComments](./CompilerUtils#function-parseDocComments)
 > 
 > <br> 
 
@@ -166,17 +166,17 @@ the source code.
 > this function returns an array of the original
 > artifacts.
 >
-> Arguments:
+> **Arguments**:
 >   * `artifacts`: Array&lt;Artifact&gt;
 >      > All artifacts to process.
 >
-> Return value: Array&lt;Artifact&gt;
+> **Return value**: Array&lt;Artifact&gt;
 >  > All artifacts, with their related comments parsed and stored inside them via the &quot;comment&quot; key.
 >
-> Notes:
+> **Notes**:
 >   * This will mutate the incoming &quot;artifacts&quot; by adding a &quot;comment&quot; key to some.
 >
-> See also: [parseDocComment](./CompilerUtils#function-parseDocComment)
+> **See also**: [parseDocComment](./CompilerUtils#function-parseDocComment)
 > 
 > <br> 
 
@@ -189,12 +189,12 @@ the source code.
 > &quot;start&quot; position, and &quot;end&quot; position properties are
 > the same.
 >
-> Arguments:
+> **Arguments**:
 >   * `artifacts`: Array&lt;Artifact&gt;
 >      > A list of artifacts and comment artifacts
 >      > to process.
 >
-> Return value: Array&lt;Artifact&gt;
+> **Return value**: Array&lt;Artifact&gt;
 >  > Return a new array of artifacts, where
 >  > duplicate artifacts have been removed.
 > 
@@ -205,7 +205,7 @@ the source code.
 #### <a name="function-sortArtifacts"></a>function `sortArtifacts`(`artifacts`: Array&lt;Artifact&gt;, `startPositionKey`?: string): Array&lt;Artifact&gt;
 > Sort all artifacts by source code position.
 >
-> Arguments:
+> **Arguments**:
 >   * `artifacts`: Array&lt;Artifact&gt;
 >      > A list of artifacts and comment artifacts
 >      > to sort.
@@ -213,7 +213,7 @@ the source code.
 >      > An optional key to pull from each artifact to specify
 >      > its start position in the code.
 >
-> Return value: Array&lt;Artifact&gt;
+> **Return value**: Array&lt;Artifact&gt;
 >  > Return a new array of artifacts, where
 >  > the artifacts have been sorted based on
 >  > their position in the source code.
